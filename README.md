@@ -1,10 +1,4 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Owen+Tanner;Electrical+Engineering+student;Firmware+%C2%B7+RF+%C2%B7+Apps" alt="Owen Tanner" />
-
-**EE student building across the stack, from signal chains to shipped apps.**
-
-</div>
+<p align="center"><img src="assets/eink.svg" alt="Owen Tanner, EE student: firmware, RF, apps" width="100%"></p>
 
 ---
 
