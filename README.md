@@ -1,7 +1,3 @@
-<p align="center"><img src="assets/eink.svg" alt="Owen Tanner, EE student: firmware, RF, apps" width="100%"></p>
-
----
-
 ### ⚡ Open source
 
 | Project | Contribution |
