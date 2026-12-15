@@ -32,10 +32,3 @@
 
 - Contributing to open-source embedded and RF tooling
 - Building native iOS and Android apps
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-tannowen-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tannowen)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-owen--t-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/24253120/owen-t)
-
-</div>
